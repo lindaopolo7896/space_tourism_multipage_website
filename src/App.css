@@ -1,0 +1,733 @@
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* NAVBAR  */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 2rem 0;
+  position: absolute;
+  width: 100%;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background-color: white;
+  margin-left: 8rem;
+}
+.nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 64px;
+  gap: 48px;
+  width: 50%;
+  margin-left: auto;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(40px);
+}
+
+.nav-link,
+.planetName {
+  position: relative;
+  text-decoration: none;
+  color: #fff;
+  padding-bottom: 10px;
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.nav-link::after,
+.planetName::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #ffff;
+  transition: width 0.3s ease;
+}
+
+.nav-link.active::after,
+.planetName.active::after {
+  width: 100%;
+}
+
+.closeIcon,
+.menuIcon {
+  font-size: 35px;
+  display: none;
+}
+
+/* HOME PAGE  */
+
+.home {
+  background: url("../src/assets/home/background-home-desktop.jpg"), #0b0d17;
+
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  align-items: end;
+  padding: 6rem 14rem;
+  justify-content: center;
+}
+
+.spaceImg {
+  width: 20%;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.tag-two {
+  font-size: 6rem;
+}
+
+.tag-line {
+  width: 50%;
+}
+
+/* CREW PAGE  */
+
+.crewCard {
+  display: flex;
+  justify-content: center;
+  padding: 6rem 6rem;
+  background: url("./assets/crew/background-crew-desktop.jpg");
+  background-position: center;
+  background-size: cover;
+  gap: 4rem;
+  height: 100vh;
+  font-family: "Bellefair";
+  flex-direction: column;
+}
+
+.crewCard .holder {
+  padding-left: 8rem;
+  padding-right: 4rem;
+}
+
+.crewDetails,
+.profileImg {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.crewDetails {
+  width: 50%;
+}
+
+.crewDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 8rem;
+}
+
+.crewDetails .description {
+  width: 100%;
+  color: #d0d6f9;
+  font-size: 20px;
+}
+
+.crewDetails .details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.carousel {
+  display: flex;
+  gap: 1rem;
+}
+
+.details .name {
+  font-size: 4rem;
+  font-weight: 200;
+}
+
+.details .role {
+  color: #ffffff;
+
+  mix-blend-mode: normal;
+  opacity: 0.5;
+  font-weight: 200;
+  font-size: 2rem;
+}
+
+.carouselDot {
+  color: #979797;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.carouselDot.active {
+  color: white;
+}
+
+.profileImg img {
+  width: 90%;
+}
+
+.profileImg {
+  width: 30%;
+}
+
+.crewCard .head {
+  display: flex;
+  align-items: center;
+  padding-left: 8rem;
+  margin-top: 5rem;
+  gap: 10px;
+}
+
+/* TECHNOLOGY  */
+
+.techCard {
+  background:
+    url("../src/assets/technology/background-technology-desktop.jpg"), #0b0d17;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  padding: 5rem 0;
+  height: 100vh;
+  gap: 20px;
+}
+
+.techCard .head {
+  display: flex;
+  gap: 10px;
+  padding-left: 14rem;
+  margin-top: 5rem;
+  align-items: center;
+
+  font-family: "Barlow Condensed";
+}
+
+.head .number {
+  color: white;
+  opacity: 0.5;
+}
+
+.techHero {
+  display: flex;
+  align-items: center;
+  gap: 5rem;
+  padding-left: 14rem;
+}
+
+.tech {
+  padding-left: 9rem;
+  gap: 4rem;
+}
+
+.techCard img {
+  width: 100%;
+  margin-top: -4rem;
+}
+
+.wrapper {
+  width: 70%;
+  padding-top: 4rem;
+}
+
+.title-tech {
+  margin: 6rem 0 3rem 14rem;
+  display: flex;
+  gap: 10px;
+  padding-top: 2rem;
+  font-family: "Barlow Condensed";
+  font-weight: 300;
+}
+
+.techHolder,
+.techNav {
+  display: flex;
+  flex-direction: column;
+}
+
+.head h1 {
+  font-size: 2rem;
+}
+
+.subtopic {
+  font-size: 5rem;
+  font-weight: 300;
+  font-family: "Bellefair";
+}
+
+.techHolder h2 {
+  color: #979797;
+  font-weight: 300;
+  font-size: 2rem;
+  font-family: "Bellefair";
+}
+
+.techHolder p {
+  width: 70%;
+  line-height: 2.5rem;
+  font-weight: 400;
+  color: #d0d6f9;
+}
+
+.techNav {
+  gap: 5rem;
+}
+
+.techNav button {
+  width: 4rem;
+  height: 4rem;
+  border: 1px solid white;
+  font-size: 20px;
+  background-color: transparent;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.techNav button:hover,
+.techNav button.active {
+  background-color: white;
+  color: #0b0d17;
+}
+
+/* DESTINATION PAGE  */
+
+.destination {
+  background:
+    url("../src/assets/destination/background-destination-desktop.jpg"), #0b0d17;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  padding: 6rem 14rem;
+  justify-content: space-between;
+  font-family: "Bellefair";
+  flex-direction: column;
+}
+
+.title {
+  margin: 5rem 0 3rem 0;
+  display: flex;
+  gap: 10px;
+  font-family: "Barlow Condensed";
+  font-weight: 300;
+}
+
+.planetHolder {
+  width: 50%;
+}
+
+.planetWrapper {
+  width: 40%;
+}
+
+.moon-img {
+  width: 100%;
+}
+
+.planetHolder .description {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  width: 80%;
+}
+
+.header {
+  font-size: 6rem;
+}
+
+.planholder,
+.holder {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.planetNav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 45%;
+  font-size: 14px;
+  margin-top: 5rem;
+}
+
+.destination .head {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+@media screen and (max-width: 1024px) {
+  .nav {
+    width: 55%;
+  }
+
+  .line {
+    margin-left: 4rem;
+  }
+  .home {
+    padding-right: 7rem;
+    padding-left: 9.5rem;
+  }
+  .tag-line {
+    width: 90%;
+  }
+
+  .spaceImg {
+    width: 35%;
+  }
+
+  .planetHolder .description {
+    width: 100%;
+  }
+
+  .destination {
+    padding-right: 3rem;
+    padding-left: 9.5rem;
+  }
+
+  .planetHolder .description {
+    gap: 1rem;
+  }
+
+  .planetNav {
+    width: 100%;
+  }
+
+  .header {
+    font-size: 3.5rem;
+  }
+
+  .crewCard {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .crewDetails {
+    gap: 2rem;
+  }
+
+  .details .name,
+  .subtopic {
+    font-size: 3rem;
+  }
+
+  .details .role {
+    font-size: 1.7rem;
+  }
+
+  .crewDetails .description {
+    font-size: 16px;
+  }
+
+  .profileImg img {
+    width: 100%;
+  }
+
+  .techCard .head,
+  .techHero {
+    padding-left: 10rem;
+  }
+
+  .techHolder {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .wrapper {
+    width: 100%;
+  }
+
+  .techHolder p {
+    font-size: 16px;
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .destination,
+  .home,
+  .crewCard,
+  .techCard {
+    height: auto;
+  }
+  .nav {
+    width: 80%;
+    margin-left: 0;
+    padding-right: 5rem;
+  }
+
+  .line {
+    margin-left: 2rem;
+  }
+
+  .home {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 14rem 0 6rem 0;
+    gap: 4rem;
+  }
+
+  .hero,
+  .planetHolder .description {
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  .tag-line {
+    width: 80%;
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .tag-two {
+    font-size: 8rem;
+  }
+
+  .tag-one {
+    font-size: 2rem;
+  }
+
+  .spaceImg {
+    width: 45%;
+  }
+
+  .planetNav {
+    width: 50%;
+    margin: auto;
+    margin-top: 2rem;
+  }
+
+  .planholder {
+    flex-direction: column;
+  }
+
+  .planetHolder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+  }
+
+  .planetHolder,
+  .planetHolder .description,
+  .holder {
+    width: 100%;
+  }
+
+  .planetWrapper {
+    width: 80%;
+  }
+
+  .destination {
+    padding: 0rem 8rem 20rem;
+  }
+
+  .destination .head {
+    margin-top: 10rem;
+
+    margin-left: -6.5rem;
+
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .destination .header {
+    font-size: 5rem;
+  }
+
+  .planetName {
+    font-size: 16px;
+  }
+
+  .destination .head-line {
+    text-align: center;
+  }
+
+  .destination .description {
+    gap: 2rem;
+  }
+
+  .crewCard {
+    padding: 6rem 0;
+  }
+
+  .crewCard .holder {
+    flex-direction: column;
+  }
+
+  .crewCard .head {
+    padding-left: 2rem;
+  }
+
+  .crewCard .holder {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .crewDetails,
+  .crewDetails .details {
+    align-items: center;
+  }
+
+  .crewDetails {
+    width: 80%;
+  }
+
+  .crewDetails .description {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .profileImg {
+    width: 50%;
+  }
+
+  .techCard .head {
+    padding: 1rem 0 1rem 1rem;
+  }
+
+  .techCard .holder {
+    flex-direction: column-reverse;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .techHero {
+    padding: 2rem;
+  }
+
+  .techNav {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .techHero {
+    flex-direction: column;
+  }
+
+  .techHolder {
+    align-items: center;
+  }
+
+  .techHolder p {
+    text-align: center;
+  }
+
+  .techHolder {
+    margin-bottom: 30rem;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .nav {
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    align-items: start;
+    justify-content: left;
+    height: 120vh;
+    width: 280px;
+    z-index: 5;
+    display: none;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .line {
+    display: none;
+  }
+
+  .navbar {
+    justify-content: space-between;
+    position: absolute;
+  }
+
+  .closeIcon,
+  .menuIcon {
+    display: block;
+  }
+
+  .home {
+    padding: 6rem 0;
+  }
+
+  .hero {
+    padding-top: 4rem;
+  }
+
+  .tag-one,
+  .tag-line {
+    font-size: 1rem;
+  }
+  .tag-two {
+    font-size: 4rem;
+  }
+
+  .destination {
+    padding: 0 2rem 6rem 2rem;
+  }
+
+  .destination .head,
+  .crewCard .head,
+  .techCard .head {
+    align-items: center;
+    margin-left: 0;
+    justify-content: center;
+  }
+
+  .destination .head {
+    margin-top: 6rem;
+  }
+
+  .crewDetails {
+    width: 95%;
+  }
+
+  .crewCard .name {
+    font-size: 2.4rem;
+  }
+
+  .techHolder h2 {
+    font-size: 1.8rem;
+  }
+  .techHolder .subtopic {
+    font-size: 2.8rem;
+  }
+  .techHolder {
+    margin-bottom: 15rem;
+  }
+}
